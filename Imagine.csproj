@@ -9,12 +9,24 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Assets\1.png" />
+    <None Remove="Assets\2.png" />
+    <None Remove="Assets\3.png" />
     <None Remove="Assets\b1.jpg" />
     <None Remove="Assets\b2.jpg" />
     <None Remove="Assets\school_logo.png" />
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Assets\1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\3.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\school_logo.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
